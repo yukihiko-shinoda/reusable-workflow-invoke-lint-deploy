@@ -58,7 +58,7 @@ The caller repo must define an `invoke` task named `dist` that produces a `dist/
 
 | Name              | Type   | Default    | Description                                    |
 | ----------------- | ------ | ---------- | ---------------------------------------------- |
-| `python-version`  | string | `'3.14'`   | Python version passed to `astral-sh/setup-uv`  |
+| `python-version`  | string | `'3.15'`   | Python version passed to `astral-sh/setup-uv`  |
 
 ### Secrets
 
